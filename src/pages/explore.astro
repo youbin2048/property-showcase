@@ -1,0 +1,33 @@
+---
+import BuildingExplorer from "../components/BuildingExplorer.vue";
+import SiteLayout from "../components/SiteLayout.astro";
+import { buildings, categoryDefinitions, floors, rooms, type RoomCategory } from "../data";
+
+const initialCategory = (Astro.url.searchParams.get("category") as RoomCategory | null) ?? undefined;
+const initialBuildingId = Astro.url.searchParams.get("building") ?? undefined;
+const initialFloorValue = Astro.url.searchParams.get("floor");
+const initialRoomId = Astro.url.searchParams.get("room") ?? undefined;
+const initialFloorNumber = initialFloorValue ? Number(initialFloorValue) : undefined;
+---
+
+<SiteLayout title="楼栋交互展示 | Property Showcase" description="楼栋、楼层、房间联动查看页面">
+  <main class="section">
+    <div class="container page-heading">
+      <p class="eyebrow">分类选房</p>
+      <h1>先按用途选择，再查看楼栋与平面图</h1>
+      <p>{categoryDefinitions.map((item) => item.name).join(" / ")} 三类房源统一入口，楼栋和楼层切换保留在二级查看流程里。</p>
+    </div>
+    <div class="container">
+      <BuildingExplorer
+        client:load
+        buildings={buildings}
+        floors={floors}
+        rooms={rooms}
+        initialCategory={initialCategory}
+        initialBuildingId={initialBuildingId}
+        initialFloorNumber={initialFloorNumber}
+        initialRoomId={initialRoomId}
+      />
+    </div>
+  </main>
+</SiteLayout>

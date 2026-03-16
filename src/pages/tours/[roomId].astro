@@ -1,0 +1,42 @@
+---
+import MarzipanoViewer from "../../components/MarzipanoViewer.vue";
+import SiteLayout from "../../components/SiteLayout.astro";
+import { rooms } from "../../data";
+
+export function getStaticPaths() {
+  return rooms
+    .filter((room) => room.hasVrTour)
+    .map((room) => ({ params: { roomId: room.id.toLowerCase() } }));
+}
+
+const roomId = Astro.params.roomId?.toUpperCase() ?? "";
+const room = rooms.find((item) => item.id === roomId);
+
+if (!room) {
+  return Astro.redirect("/explore/");
+}
+
+const scenes = [
+  { id: "entrance", name: "入口视角", image: "/images/tours/a-302-entrance.svg", linkTo: "window" },
+  { id: "window", name: "窗边视角", image: "/images/tours/a-302-window.svg", linkTo: "entrance" },
+];
+---
+
+<SiteLayout title={`${room.roomNo} 全景看房 | Property Showcase`} description={`${room.roomNo} 全景看房页面`}>
+  <main class="section">
+    <div class="container tour-page">
+      <div class="tour-topbar card">
+        <a class="button button-secondary" href={`/explore/?building=${room.building}&floor=${room.floor}&room=${room.id}`}>返回房源详情</a>
+        <div>
+          <p class="eyebrow">全景看房</p>
+          <h1>{room.roomNo}</h1>
+        </div>
+        <a class="button button-primary" href={`tel:${room.contactPhone}`}>联系看房</a>
+      </div>
+      <div class="tour-note card">
+        <p>示例页已接入 Marzipano，支持拖拽浏览、点位切换和热点跳转。后续可直接替换成导出的真实全景素材。</p>
+      </div>
+      <MarzipanoViewer client:load scenes={scenes} />
+    </div>
+  </main>
+</SiteLayout>

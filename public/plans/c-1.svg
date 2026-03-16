@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420">
+  <rect width="680" height="420" rx="24" fill="#f3efe8"/>
+  <rect x="24" y="24" width="632" height="372" rx="22" fill="#fbfaf7" stroke="#ddd3c4" stroke-width="2"/>
+  <rect x="34" y="48" width="612" height="324" rx="20" fill="#ffffff" stroke="#e1d7ca" stroke-width="2"/>
+  <text x="340" y="132" text-anchor="middle" font-size="28" fill="#6f633b" font-family="Arial">C栋 1层整层空间</text>
+  <text x="340" y="200" text-anchor="middle" font-size="22" fill="#837352" font-family="Arial">约 500 平方米</text>
+  <text x="340" y="244" text-anchor="middle" font-size="18" fill="#8b7b5d" font-family="Arial">适合车间 / 仓储 / 大开间使用</text>
+</svg>

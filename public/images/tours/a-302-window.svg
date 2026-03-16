@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024">
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#eef4ef"/>
+      <stop offset="50%" stop-color="#dae8df"/>
+      <stop offset="100%" stop-color="#f7f7f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="2048" height="1024" fill="url(#bg2)"/>
+  <ellipse cx="1024" cy="820" rx="860" ry="170" fill="#d1ddd5"/>
+  <rect x="200" y="210" width="460" height="470" rx="32" fill="#eff6f1"/>
+  <rect x="760" y="220" width="640" height="430" rx="28" fill="#d9e6de"/>
+  <rect x="1490" y="180" width="220" height="520" rx="30" fill="#f9fbfa"/>
+  <text x="812" y="160" font-size="78" fill="#214b3e" font-family="Arial">A-302 窗边视角</text>
+</svg>

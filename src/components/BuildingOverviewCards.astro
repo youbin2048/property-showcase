@@ -1,0 +1,46 @@
+---
+import type { Building } from "../data";
+
+interface Props {
+  buildings: Building[];
+}
+
+const { buildings } = Astro.props;
+---
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">园区资源</p>
+      <h2>楼栋信息作为二级参考</h2>
+    </div>
+    <div class="card-grid">
+      {buildings.map((building) => (
+        <article class="card building-card">
+          <img src={building.coverImage} alt={`${building.name} 封面图`} />
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>{building.name}</h3>
+              <span class="status-chip status-vacant">{building.vacantCount} 间空置</span>
+            </div>
+            <p>{building.summary}</p>
+            <dl class="meta-grid">
+              <div>
+                <dt>总层数</dt>
+                <dd>{building.totalFloors} 层</dd>
+              </div>
+              <div>
+                <dt>主要用途</dt>
+                <dd>{building.usage}</dd>
+              </div>
+              <div>
+                <dt>起租价格</dt>
+                <dd>¥{building.minPrice} / 月</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

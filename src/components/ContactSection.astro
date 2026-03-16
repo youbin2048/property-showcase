@@ -1,0 +1,29 @@
+---
+import { contactInfo } from "../data";
+---
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-block card">
+      <div>
+        <p class="eyebrow">联系方式</p>
+        <h2>预约看房与空房咨询</h2>
+        <p>{contactInfo.note}</p>
+      </div>
+      <dl class="contact-grid">
+        <div>
+          <dt>电话</dt>
+          <dd><a href={`tel:${contactInfo.phone}`}>{contactInfo.phone}</a></dd>
+        </div>
+        <div>
+          <dt>微信</dt>
+          <dd>{contactInfo.wechat}</dd>
+        </div>
+        <div>
+          <dt>看房时间</dt>
+          <dd>{contactInfo.serviceHours}</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>

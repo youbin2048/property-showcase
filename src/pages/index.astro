@@ -1,0 +1,25 @@
+---
+import BuildingOverviewCards from "../components/BuildingOverviewCards.astro";
+import CategoryOverviewCards from "../components/CategoryOverviewCards.astro";
+import ContactSection from "../components/ContactSection.astro";
+import HomeHero from "../components/HomeHero.astro";
+import OverallCampusMap from "../components/OverallCampusMap.astro";
+import SiteLayout from "../components/SiteLayout.astro";
+import VacancyCards from "../components/VacancyCards.astro";
+import { buildings, rooms, siteMeta } from "../data";
+
+const featuredRooms = rooms.filter((room) => room.featured).slice(0, 3);
+---
+
+<SiteLayout title={siteMeta.title} description={siteMeta.description}>
+  <main>
+    <HomeHero />
+    <CategoryOverviewCards />
+    <BuildingOverviewCards buildings={buildings} />
+    <OverallCampusMap />
+    <div id="featured">
+      <VacancyCards rooms={featuredRooms} />
+    </div>
+    <ContactSection />
+  </main>
+</SiteLayout>

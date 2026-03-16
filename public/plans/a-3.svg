@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420">
+  <defs>
+    <linearGradient id="planBg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f7f8f4"/>
+      <stop offset="100%" stop-color="#eef2ec"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="680" height="420" rx="26" fill="url(#planBg)"/>
+  <rect x="16" y="16" width="648" height="388" rx="24" fill="#fbfcf9" stroke="#cfd8d1" stroke-width="2"/>
+
+  <rect x="30" y="34" width="620" height="140" rx="18" fill="#ffffff" stroke="#d9e1da" stroke-width="2"/>
+  <rect x="30" y="188" width="620" height="34" rx="16" fill="#edf2ed"/>
+  <rect x="30" y="236" width="620" height="148" rx="18" fill="#ffffff" stroke="#d9e1da" stroke-width="2"/>
+
+  <line x1="178" y1="34" x2="178" y2="174" stroke="#d5ddd6" stroke-width="2"/>
+  <line x1="272" y1="34" x2="272" y2="174" stroke="#d5ddd6" stroke-width="2"/>
+  <line x1="380" y1="34" x2="380" y2="174" stroke="#d5ddd6" stroke-width="2"/>
+  <line x1="492" y1="34" x2="492" y2="174" stroke="#d5ddd6" stroke-width="2"/>
+
+  <line x1="122" y1="236" x2="122" y2="384" stroke="#d5ddd6" stroke-width="2"/>
+  <line x1="304" y1="236" x2="304" y2="384" stroke="#d5ddd6" stroke-width="2"/>
+  <line x1="416" y1="236" x2="416" y2="384" stroke="#d5ddd6" stroke-width="2"/>
+  <line x1="564" y1="236" x2="564" y2="384" stroke="#d5ddd6" stroke-width="2"/>
+
+  <rect x="306" y="238" width="108" height="144" rx="14" fill="#f1f1ee" stroke="#d2d6d2" stroke-width="2"/>
+  <line x1="318" y1="262" x2="402" y2="262" stroke="#c7ccca" stroke-width="2"/>
+  <line x1="318" y1="286" x2="402" y2="286" stroke="#c7ccca" stroke-width="2"/>
+  <line x1="318" y1="310" x2="402" y2="310" stroke="#c7ccca" stroke-width="2"/>
+  <line x1="318" y1="334" x2="402" y2="334" stroke="#c7ccca" stroke-width="2"/>
+  <line x1="318" y1="358" x2="402" y2="358" stroke="#c7ccca" stroke-width="2"/>
+
+  <text x="340" y="210" font-size="14" fill="#6d7c75" text-anchor="middle" font-family="Arial">走廊</text>
+  <text x="76" y="316" font-size="14" fill="#7a8680" text-anchor="middle" font-family="Arial">公卫</text>
+  <text x="360" y="320" font-size="18" fill="#6b726f" text-anchor="middle" font-family="Arial">楼梯</text>
+  <text x="608" y="316" font-size="14" fill="#7a8680" text-anchor="middle" font-family="Arial">公卫</text>
+</svg>

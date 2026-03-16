@@ -1,0 +1,58 @@
+---
+import { categoryDefinitions, rooms } from "../data";
+
+const categories = categoryDefinitions.map((category) => {
+  const categoryRooms = rooms.filter((room) => room.category === category.id);
+  const pricedRooms = categoryRooms.filter((room) => typeof room.price === "number");
+  const vacantCount = categoryRooms.filter((room) => room.status === "vacant").length;
+  const minPrice = pricedRooms.length ? Math.min(...pricedRooms.map((room) => room.price!)) : undefined;
+
+  return {
+    ...category,
+    roomCount: categoryRooms.length,
+    vacantCount,
+    minPrice,
+    featuredRoom: categoryRooms.find((room) => room.featured) ?? categoryRooms[0],
+  };
+});
+---
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">用途分类</p>
+      <h2>先按需求选房，再进入平面图查看</h2>
+    </div>
+    <div class="card-grid category-grid">
+      {categories.map((category) => (
+        <article class="card category-card">
+          <img src={category.featuredRoom?.images[0]} alt={`${category.name} 示例房源`} />
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>{category.name}</h3>
+              <span class="status-chip status-vacant">{category.vacantCount} 间可租</span>
+            </div>
+            <p>{category.description}</p>
+            <dl class="meta-grid category-meta">
+              <div>
+                <dt>适合用途</dt>
+                <dd>{category.suitableFor}</dd>
+              </div>
+              <div>
+                <dt>当前房源</dt>
+                <dd>{category.roomCount} 间</dd>
+              </div>
+              <div>
+                <dt>起租价格</dt>
+                <dd>{typeof category.minPrice === "number" ? `¥${category.minPrice} / 月` : "待补充"}</dd>
+              </div>
+            </dl>
+            <div class="card-actions">
+              <a class="button button-primary" href={`/explore/?category=${category.id}`}>进入{category.name}</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

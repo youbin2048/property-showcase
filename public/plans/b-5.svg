@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420">
+  <rect width="680" height="420" fill="#eef3f6"/>
+  <rect x="42" y="72" width="596" height="244" rx="30" fill="#fbfcfd" stroke="#b5c3cf" stroke-width="8"/>
+  <rect x="42" y="316" width="596" height="38" rx="18" fill="#dce5eb"/>
+  <text x="48" y="52" font-size="28" fill="#204b73" font-family="Arial">B栋 5层平面图</text>
+  <text x="284" y="340" font-size="20" fill="#54708a" font-family="Arial">中央走廊</text>
+</svg>

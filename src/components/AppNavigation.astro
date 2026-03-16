@@ -1,0 +1,37 @@
+---
+interface NavItem {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+
+const items: NavItem[] = [
+  { label: "首页", href: "/" },
+  { label: "分类选房", href: "/explore/" },
+  { label: "推荐房源", href: "/#featured" },
+  { label: "联系看房", href: "/#contact" },
+];
+---
+
+<aside class="site-sidebar desktop-only">
+  <a class="brand-mark" href="/">
+    <strong>Property</strong>
+    <span>Showcase</span>
+  </a>
+  <nav class="site-nav">
+    {items.map((item) => (
+      <a class:list={["site-nav-link", { active: currentPath === item.href }]} href={item.href}>
+        {item.label}
+      </a>
+    ))}
+  </nav>
+  <div class="sidebar-note">
+    <p class="eyebrow">导览方式</p>
+    <p>先按用途选房，再查看楼栋、楼层和平面图，楼栋信息保留在二级交互里。</p>
+  </div>
+</aside>

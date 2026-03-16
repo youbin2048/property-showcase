@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#e8efe9"/>
+  <rect x="170" y="70" width="260" height="250" rx="24" fill="#214b3e"/>
+  <rect x="245" y="110" width="110" height="210" fill="#f0f6f1"/>
+  <text x="250" y="370" font-size="42" fill="#214b3e" font-family="Arial">A栋</text>
+</svg>

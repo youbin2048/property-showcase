@@ -1,0 +1,56 @@
+---
+import { categoryLabelMap, type Room } from "../data";
+
+interface Props {
+  rooms: Room[];
+}
+
+const { rooms } = Astro.props;
+
+function formatPrice(price?: number) {
+  return typeof price === "number" ? `¥${price} / 月` : "价格待补充";
+}
+
+function formatArea(area?: number) {
+  return typeof area === "number" ? `${area} ㎡` : "面积待补充";
+}
+---
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">推荐房源</p>
+      <h2>当前优先展示的可租房源</h2>
+    </div>
+    <div class="card-grid">
+      {rooms.map((room) => (
+        <article class="card vacancy-card">
+          <img src={room.images[0]} alt={`${room.roomNo} 房源图片`} />
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>{room.roomNo}</h3>
+              <span class={`status-chip status-${room.status}`}>{room.status === "vacant" ? "可租" : "推荐"}</span>
+            </div>
+            <p class="tag-text">{categoryLabelMap[room.category]}</p>
+            <p>{room.description}</p>
+            <div class="meta-inline">
+              <span>{formatArea(room.area)}</span>
+              <span>{formatPrice(room.price)}</span>
+              <span>{room.roomType}</span>
+            </div>
+            <div class="card-actions">
+              <a class="button button-secondary" href={`/explore/?building=${room.building}&floor=${room.floor}&room=${room.id}`}>
+                查看详情
+              </a>
+              {room.hasVrTour && room.vrTourPath ? (
+                <a class="button button-primary" href={room.vrTourPath}>
+                  全景看房
+                </a>
+              ) : null}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

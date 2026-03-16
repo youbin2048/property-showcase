@@ -1,0 +1,21 @@
+---
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+
+const items = [
+  { label: "首页", href: "/" },
+  { label: "分类", href: "/explore/" },
+  { label: "联系", href: "/#contact" },
+];
+---
+
+<nav class="mobile-bottom-nav mobile-only">
+  {items.map((item) => (
+    <a class:list={["mobile-bottom-link", { active: currentPath === item.href }]} href={item.href}>
+      {item.label}
+    </a>
+  ))}
+</nav>

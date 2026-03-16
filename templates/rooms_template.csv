@@ -1,0 +1,3 @@
+room_id,room_no,category,building_id,floor,area_sqm,price_per_month,deposit_rule,room_type,orientation,status,purpose,decoration,facilities,description,images,contact_phone,contact_wechat,has_vr_tour,vr_tour_path,is_featured,plan_region_hint,notes
+A-301,A-301,dormitory,A,3,34,1500,押一付三,单间,南向,rented,居住,简装,"窗户|基础照明|空调位",标准单间，靠近走廊左侧，适合单人入住。,"/images/rooms/a-301-1.jpg|/images/rooms/a-301-2.jpg",13800000000,leasing-service,false,,false,左上第1间,
+A-302,A-302,dormitory,A,3,22,1380,押一付三,单间,南向,vacant,居住,简装,"窗户|基础照明",紧凑型单间，适合单人入住。,"/images/rooms/a-302-1.jpg|/images/rooms/a-302-2.jpg",13800000000,leasing-service,true,/tours/a-302/,true,左上第2间,

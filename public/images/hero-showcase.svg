@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f6faf7"/>
+      <stop offset="100%" stop-color="#dfe9e3"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" rx="40" fill="url(#sky)"/>
+  <circle cx="705" cy="130" r="72" fill="#d8e7de"/>
+  <rect x="128" y="260" width="160" height="250" rx="16" fill="#2f5e50"/>
+  <rect x="332" y="190" width="196" height="320" rx="16" fill="#204b73"/>
+  <rect x="574" y="230" width="154" height="280" rx="16" fill="#6b7b84"/>
+  <rect x="86" y="510" width="644" height="30" rx="15" fill="#ccd8d1"/>
+  <text x="126" y="592" font-size="44" fill="#214b3e" font-family="Arial">A / B / C 三栋楼空置房源一站式查看</text>
+</svg>
